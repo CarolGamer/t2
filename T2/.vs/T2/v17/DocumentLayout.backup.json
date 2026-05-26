@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|c:\\users\\upn\\downloads\\t2 estructura de datos\\t2\\t2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|solutionrelative:t2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|c:\\users\\upn\\downloads\\t2 estructura de datos\\t2\\t2\\arbolbbp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|solutionrelative:t2\\arbolbbp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|c:\\users\\upn\\downloads\\t2 estructura de datos\\t2\\t2\\nodop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|solutionrelative:t2\\nodop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|c:\\users\\upn\\downloads\\t2 estructura de datos\\t2\\t2\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03671BD7-72F8-4006-97BD-344E30293617}|T2\\T2.csproj|solutionrelative:t2\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\Empleado.cs",
+              "RelativeDocumentMoniker": "T2\\Empleado.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\Empleado.cs",
+              "RelativeToolTip": "T2\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:49:01.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ARBOLBBP.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\ARBOLBBP.cs",
+              "RelativeDocumentMoniker": "T2\\ARBOLBBP.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\ARBOLBBP.cs",
+              "RelativeToolTip": "T2\\ARBOLBBP.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwIsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:47:49.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NodoP.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\NodoP.cs",
+              "RelativeDocumentMoniker": "T2\\NodoP.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\NodoP.cs",
+              "RelativeToolTip": "T2\\NodoP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:20:05.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\Program.cs",
+              "RelativeDocumentMoniker": "T2\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\T2 ESTRUCTURA DE DATOS\\T2\\T2\\Program.cs",
+              "RelativeToolTip": "T2\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwFsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:13:14.52Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
